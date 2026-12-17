@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Café - Contact</title>
+    <style>
+        body { font-family: Arial; margin: 0; background: #FAF9F6; }
+        header { background-color: #E6E6FA; padding: 20px; text-align: center; }
+        nav { background-color: #FFE4B5; padding: 12px; text-align: center; }
+        nav a { margin: 0 15px; text-decoration: none; color: #8B4513; font-weight: bold; }
+        nav a.active { text-decoration: underline; }
+        /* CONTACT - Green */
+        main { background-color: #E0FFE0; padding: 30px; margin: 20px; border-radius: 10px; border: 1px solid #90EE90; }
+        form { max-width: 500px; margin: auto; }
+        input, textarea { width: 100%; padding: 10px; margin: 8px 0; border: 1px solid #ccc; border-radius: 4px; }
+        button { background: #90EE90; padding: 12px; border: none; width: 100%; font-weight: bold; cursor: pointer; border-radius: 4px; }
+        button:hover { background: #7CCD7C; }
+        footer { background-color: #FFDAB9; text-align: center; padding: 15px; }
+    </style>
+</head>
+<body>
+    <header><h1>☕ CONTACT MY CAFÉ</h1></header>
+    <nav>
+        <a href="index.html">HOME</a> | 
+        <a href="menu.html">MENU</a> | 
+        <a href="media.html">MEDIA</a> | 
+        <a href="contact.html" class="active">CONTACT</a>
+    </nav>
+    <main>
+        <h2>Send Us a Message</h2>
+        <p>The Contact tab allows visitors to send messages or inquiries.</p>
+        <form>
+            <label>Full Name:</label>
+            <input type="text" name="name" required>
+            
+            <label>Email:</label>
+            <input type="email" name="email" required>
+            
+            <label>Message:</label>
+            <textarea name="message" rows="5" required></textarea>
+            
+            <button type="submit">SUBMIT</button>
+        </form>
+    </main>
+    <footer><p>© 2026 My Café. All Rights Reserved.</p></footer>
+</body>
+</html>
